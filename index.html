@@ -11,40 +11,42 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://kali-mx.github.io/" />
   <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="80">🛡️</text></svg>'>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Source+Sans+3:wght@400;500;600&display=swap">
   <style>
     :root {
-      --bg: #0b0d10;
-      --panel: #12161c;
-      --text: #e9eef5;
-      --muted: #a7b0bd;
-      --accent: #58a6ff;
-      --border: #1e2630;
-      --ok: #2ea043;
+      --bg: #0C110A;
+      --panel: #131A10;
+      --text: #DDD6C2;
+      --muted: #9A9080;
+      --accent: #E8BC50;
+      --border: #2A3A24;
+      --ok: #68C888;
     }
     * { box-sizing: border-box; }
-    html,body { margin:0; padding:0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; }
+    html,body { margin:0; padding:0; background: var(--bg); color: var(--text); font-family: 'Source Sans 3', ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: 16px; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .wrap { max-width: 1040px; margin: 0 auto; padding: 24px; }
     header {
       display: grid; grid-template-columns: 96px 1fr; gap: 20px; align-items: center; margin-top: 12px; margin-bottom: 24px;
-      background: linear-gradient(180deg, rgba(88,166,255,0.10), rgba(88,166,255,0.0));
+      background: linear-gradient(180deg, rgba(232,188,80,0.07), rgba(232,188,80,0.0));
       border: 1px solid var(--border); border-radius: 16px; padding: 20px;
     }
     .avatar {
       width: 96px; height: 96px; border-radius: 16px; background: var(--panel); display:flex; align-items:center; justify-content:center; font-size:48px; border:1px solid var(--border);
     }
-    h1 { margin: 0 0 6px 0; font-size: 28px; line-height: 1.2; }
+    h1 { margin: 0 0 6px 0; font-size: clamp(22px, 3.5vw, 32px); line-height: 1.2; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; letter-spacing: 0.01em; }
     .tagline { margin: 0; color: var(--muted); }
     .actions { margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .btn {
       display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border);
       background: var(--panel); color: var(--text); text-decoration: none; font-weight: 600;
     }
-    .btn:hover { background: #161b22; text-decoration: none; }
-    .btn.primary { background: var(--accent); color: #071422; border-color: transparent; }
+    .btn:hover { background: color-mix(in srgb, var(--panel) 60%, var(--bg)); text-decoration: none; }
+    .btn.primary { background: var(--accent); color: #1A1200; border-color: transparent; font-weight: 700; }
+    .btn.primary:hover { background: color-mix(in srgb, var(--accent) 85%, #fff); text-decoration: none; }
     .section { margin-top: 28px; }
-    .section h2 { font-size: 18px; letter-spacing: .02em; margin: 0 0 12px 0; color: var(--muted); text-transform: uppercase; }
+    .section h2 { font-size: 13px; letter-spacing: .08em; margin: 0 0 12px 0; color: var(--muted); text-transform: uppercase; font-family: ui-monospace, 'Courier New', monospace; font-weight: 600; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -54,7 +56,7 @@
       background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 16px;
       display: flex; flex-direction: column; gap: 10px;
     }
-    .card h3 { margin: 0; font-size: 18px; }
+    .card h3 { margin: 0; font-size: 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; }
     .meta { color: var(--muted); font-size: 14px; }
     footer { color: var(--muted); font-size: 13px; margin: 24px 0 8px; text-align: center; }
     .pill { display: inline-flex; align-items: center; justify-content: center; font-size: 12px; border:1px solid var(--border); border-radius: 999px; padding: 4px 8px; color: var(--muted); }
